@@ -39,6 +39,7 @@ This project uses Base64 encoding to obfuscate note content before saving it to 
 ---
 
 Project Structure
+```
 /secure-note-extension
 ├── manifest.json # Extension configuration (Manifest V3)
 ├── background.js # Service worker handling events
@@ -49,3 +50,4 @@ Project Structure
 ├── popup.css # Popup styling
 ├── utils.js # Encryption / decryption helpers
 └── README.md
+```
