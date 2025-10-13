@@ -1,4 +1,4 @@
-# 🔐 Secure Note Taker Browser Extension
+# 🔐 Note Taker Browser Extension
 
 A simple browser extension that allows users to **add and manage encrypted notes per domain**.  
 All notes are stored locally and remain available even after restarting the browser.
@@ -10,7 +10,7 @@ All notes are stored locally and remain available even after restarting the brow
 1. Clone or download this repository:
 
     ```bash
-    git clone https://github.com/USERNAME/secure-note-extension.git
+    git clone https://github.com/IceMenethil/Note-Taker-Browser-Extension
 
     ```
 
