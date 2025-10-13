@@ -1,0 +1,34 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width,initial-scale=1"/>
+  <title>Secure Notes</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div id="app" class="app">
+    <header class="header">
+      <div id="domain" class="domain">—</div>
+      <button id="addNoteBtn" class="btn">+ Нова нотатка</button>
+    </header>
+
+    <main class="notes-list" id="notesList" aria-live="polite">
+      <!-- список нотаток буде вставлений тут -->
+    </main>
+
+    <!-- простий модал для додавання нотатки -->
+    <div id="noteEditor" class="note-editor hidden">
+      <textarea id="noteText" rows="6" placeholder="Ваша нотатка..."></textarea>
+      <div class="editor-actions">
+        <button id="saveNote" class="btn primary">Зберегти</button>
+        <button id="cancelNote" class="btn">Скасувати</button>
+      </div>
+    </div>
+
+  </div>
+
+  <script src="utils.js"></script>
+  <script type="module" src="popup.js"></script>
+</body>
+</html>
